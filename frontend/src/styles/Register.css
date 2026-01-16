@@ -1,0 +1,182 @@
+/* Wrapper con 2 columnas */
+.register-wrapper {
+  display: flex;
+  height: 100vh;
+}
+
+/* Columna izquierda con avatares */
+.register-avatars {
+  flex: 1;
+  background-image: url("../assets/Fondo.jpg");
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  border-right: 1px solid #e5e7eb;
+}
+
+.register-avatars h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Contenedor de avatares con grid responsivo */
+.avatars-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas fijas */
+  gap: 1rem;
+  justify-items: center;
+  padding: 1rem;
+  max-width: 300px; /* Limitar el ancho máximo */
+}
+
+.avatar-option {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform 0.2s, border 0.2s;
+  object-fit: cover; /* Asegura que las imágenes mantengan su relación de aspecto */
+}
+
+.avatar-option:hover {
+  transform: scale(1.1);
+  border: 2px solid #4f46e5;
+}
+
+.avatar-option.selected {
+  border: 2px solid #4f46e5;
+  box-shadow: 0 0 8px rgba(79, 70, 229, 0.5);
+}
+
+/* Columna derecha con formulario */
+.register-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #10c3fa;
+}
+
+/* Caja del formulario */
+.register-form {
+  width: 100%;
+  max-width: 360px;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* Resto del CSS permanece igual */
+.register-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #4f46e5;
+}
+
+.register-form h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.register-form .subtitle {
+  color: #6b7280;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.register-form input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.register-form input:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+.register-form button {
+  width: 100%;
+  padding: 0.75rem;
+  background: #4f46e5;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.register-form button:hover {
+  background: #4338ca;
+}
+
+.selected-preview {
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.selected-preview img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #4f46e5;
+}
+
+.login-link {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.login-link a {
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* Media queries para responsividad */
+@media (max-width: 768px) {
+  .register-wrapper {
+    flex-direction: column;
+  }
+  
+  .register-avatars {
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 1rem;
+  }
+  
+  .avatars-container {
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas en móviles */
+    max-width: 100%;
+  }
+  
+  .avatar-option {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .avatars-container {
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas en pantallas muy pequeñas */
+  }
+  
+  .avatar-option {
+    width: 50px;
+    height: 50px;
+  }
+}

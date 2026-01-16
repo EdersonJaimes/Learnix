@@ -1,0 +1,74 @@
+.create-course-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+  background: #f7f9fc;
+  min-height: 100vh;
+}
+
+.create-course-form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.create-course-form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.create-course-form input,
+.create-course-form textarea,
+.create-course-form select {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.2s ease;
+}
+
+.create-course-form input:focus,
+.create-course-form textarea:focus,
+.create-course-form select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.create-course-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.create-course-form button {
+  width: 100%;
+  background: #007bff;
+  color: white;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.create-course-form button:hover {
+  background: #0056b3;
+}
+
+.error-message {
+  color: #d9534f;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.success-message {
+  color: #28a745;
+  text-align: center;
+  margin-bottom: 1rem;
+}

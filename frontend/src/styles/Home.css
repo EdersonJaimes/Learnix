@@ -1,0 +1,163 @@
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 2rem;
+  background: #1767b8;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-buttons {
+  margin-top: 1.5rem;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 1rem;
+}
+
+.btn-primary {
+  background: #4f46e5;
+  color: #fff;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: #333;
+}
+
+.hero-image img {
+  width: 400px;
+  border-radius: 12px;
+}
+
+/* Beneficios */
+.benefits {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #4f46e5;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.benefit-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Info con imagen */
+.info-section {
+  display: flex;
+  align-items: center;
+  padding: 4rem 2rem;
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.info-image img {
+  width: 350px;
+  border-radius: 12px;
+}
+
+.info-text {
+  max-width: 500px;
+}
+
+
+.testimonials {
+  padding: 2rem 1rem;
+  background: #0ca17c;
+  text-align: center;
+  margin-bottom: 3rem; /* 👈 espacio extra antes del footer */
+}
+
+.testimonials-row {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+/* Tarjetas de testimonios */
+.testimonial-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  max-width: 300px;
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+/* Imagen más ancha estilo banner */
+.testimonial-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.testimonial-card p {
+  font-size: 0.95rem;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.testimonial-card span {
+  font-size: 1.1rem;
+  color: #fbbf24; /* amarillo estrellas */
+}
+
+/* Footer con separación */
+.footer {
+  background: #1e293b;
+  color: #fff;
+  padding: 2rem 1rem;
+  text-align: center;
+  margin-top: 3rem; /* 👈 separación extra */
+  border-top: 4px solid #3b82f6;
+}
+
+.comments {
+  text-align: center;
+  margin: 2rem 0;
+}
+.comment-box {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.comment-input {
+  padding: 0.5rem;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}

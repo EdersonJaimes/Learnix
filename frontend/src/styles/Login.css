@@ -1,0 +1,108 @@
+/* Wrapper con 2 columnas */
+.login-wrapper {
+  display: flex;
+  height: 100vh;
+}
+
+/* Columna izquierda con imagen */
+.login-image {
+  flex: 1;
+  background-color: #f9fafb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* 👈 hace que ocupe toda la altura de la ventana */
+}
+
+.login-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 👈 ajusta la imagen sin deformarla */
+}
+
+
+/* Columna derecha con formulario */
+.login-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+}
+
+/* Caja del formulario */
+.login-form {
+  width: 100%;
+  max-width: 360px;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* Icono */
+.login-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #4f46e5;
+}
+
+/* Título y subtítulo */
+.login-form h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.login-form .subtitle {
+  color: #6b7280;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Inputs */
+.login-form input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.login-form input:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+/* Botón */
+.login-form button {
+  width: 100%;
+  padding: 0.75rem;
+  background: #4f46e5;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background: #4338ca;
+}
+
+/* Enlace a registro */
+.register-link {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.register-link a {
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
